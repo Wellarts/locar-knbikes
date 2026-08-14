@@ -78,7 +78,7 @@ class OrdemServicoResource extends Resource
                         Forms\Components\DatePicker::make('data_emissao')
                             ->required()
                             ->default(now())
-                            ->label('Data de Emissão'),
+                            ->label('Data'),
 
                         // Forms\Components\TextInput::make('km_troca')                                   
                         //     ->required()
@@ -134,24 +134,24 @@ class OrdemServicoResource extends Resource
                 // Tables\Columns\TextColumn::make('veiculo.placa')
                 //     ->searchable()
                 //     ->label('Placa'),
-                // Tables\Columns\TextColumn::make('status')
-                //     ->label('Status')
-                //     ->alignCenter()
-                //     ->formatStateUsing(fn($state) => match ($state) {
-                //         0 => 'Pendente',
-                //         1 => 'Concluído',
-                //     })
-                //     ->badge()
-                //     ->color(fn($state) => match ($state) {
-                //         0 => 'danger',
-                //         1 => 'success',
-                //     })
-                //     ->icon(fn($state) => match ($state) {
-                //         0 => 'heroicon-o-clock',
-                //         1 => 'heroicon-o-check',
-                //     })
-                //     ->sortable()
-                //     ->searchable(),
+                Tables\Columns\TextColumn::make('status')
+                    ->label('Status')
+                    ->alignCenter()
+                    ->formatStateUsing(fn($state) => match ($state) {
+                        0 => 'Pendente',
+                        1 => 'Concluído',
+                    })
+                    ->badge()
+                    ->color(fn($state) => match ($state) {
+                        0 => 'danger',
+                        1 => 'success',
+                    })
+                    ->icon(fn($state) => match ($state) {
+                        0 => 'heroicon-o-clock',
+                        1 => 'heroicon-o-check',
+                    })
+                    ->sortable()
+                    ->searchable(),
                 // Tables\Columns\TextColumn::make('km_troca')
                 //     ->alignCenter()
                 //     ->label('KM de Troca'),
