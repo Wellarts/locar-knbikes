@@ -182,7 +182,7 @@
             <tr>
                 <th>Pagamento:</th>
                 <td style="font-size: 12px">{{ $ordemServico->formaPagamento->nome ?? '' }}</td>
-                <th>Veículo:</th>
+                <th>Bicicleta:</th>
                 <td style="font-size: 12px">{{ $ordemServico->veiculo->modelo ?? '' }}</td>
             </tr>
             <tr>

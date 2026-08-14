@@ -206,7 +206,7 @@
                 <th style="text-align: left;">Cliente</th>
                 <th style="text-align: left;">Fornecedor</th>
                 <th style="text-align: left;">Pagamento</th>
-                <th style="text-align: left;">Veículo</th>
+                <th style="text-align: left;">Bicicleta</th>
                 <th style="text-align: left;">Data de Emissão</th>
                 <th style="text-align: left;">Autorizado Por</th>
                 <th style="text-align: left;">Status</th>
@@ -369,9 +369,9 @@
     @endphp
 
     <table class="summary-table">
-        <!-- Totais por Veículo -->
+        <!-- Totais por Bicicleta -->
         <tr>
-            <td colspan="2" class="summary-header">Totais por Veículo:</td>
+            <td colspan="2" class="summary-header">Totais por Bicicleta:</td>
         </tr>
         @foreach ($totaisVeiculo as $veiculo => $total)
             <tr>
