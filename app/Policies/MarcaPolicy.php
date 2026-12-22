@@ -29,7 +29,7 @@ class MarcaPolicy
      */
     public function create(User $user): bool
     {
-        return $user->hasPermissionTo('Create Fornecedor');
+        return $user->hasPermissionTo('Create Marca');
     }
 
     /**
@@ -37,7 +37,7 @@ class MarcaPolicy
      */
     public function update(User $user, Marca $marca): bool
     {
-        return $user->hasPermissionTo('Update Fornecedor');
+        return $user->hasPermissionTo('Update Marca');
     }
 
     /**
@@ -45,7 +45,7 @@ class MarcaPolicy
      */
     public function delete(User $user, Marca $marca): bool
     {
-        return $user->hasPermissionTo('Delete Fornecedor');
+        return $user->hasPermissionTo('Delete Marca');
     }
 
     /**
